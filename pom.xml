@@ -53,7 +53,7 @@
         <com.dumbster.version>1.7.1</com.dumbster.version>
         <com.github.cloudfoundry-community.nats-client.version>0.5.1</com.github.cloudfoundry-community.nats-client.version>
         <com.license4j.version>4.6.0</com.license4j.version>
-        <com.nimbusds.version>3.0</com.nimbusds.version>
+        <com.nimbusds.version>9.37.4</com.nimbusds.version>
         <commons-configuration.version>1.10</commons-configuration.version>
         <de.flapdoodle.embed-mongo.version>1.50.0</de.flapdoodle.embed-mongo.version>
         <jline.version>2.12</jline.version>
@@ -62,13 +62,13 @@
         <maven.snapshots.repo.url>https://maven.codenvycorp.com/content/repositories/codenvy-private-snapshots/</maven.snapshots.repo.url>
         <org.apache.apacheds.version>1.5.7</org.apache.apacheds.version>
         <org.apache.karaf.version>3.0.2</org.apache.karaf.version>
-        <org.apache.sshd.version>0.9.0</org.apache.sshd.version>
+        <org.apache.sshd.version>2.19.0</org.apache.sshd.version>
         <org.flyway.version>4.0.3</org.flyway.version>
         <org.ldaptive.version>1.2.0</org.ldaptive.version>
         <org.mongodb.version>3.2.1</org.mongodb.version>
         <org.osgi.version>5.0.0</org.osgi.version>
         <org.scala.lang.version>2.10.4</org.scala.lang.version>
-        <org.thymeleaf.version>3.0.3.RELEASE</org.thymeleaf.version>
+        <org.thymeleaf.version>3.1.5.RELEASE</org.thymeleaf.version>
         <site.classifier>onprem-se</site.classifier>
         <version.license-header>codenvy-codenvy-license-resource-bundle</version.license-header>
         <version.license.header.artifactid>codenvy-codenvy-license-resource-bundle</version.license.header.artifactid>
